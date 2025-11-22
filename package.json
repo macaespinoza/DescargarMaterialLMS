@@ -1,0 +1,22 @@
+{
+  "name": "descarga-material",
+  "version": "1.0.0",
+  "description": "Mini app para descargar en formato PDF todos los contenidos de una plataforma LMS.",
+  "main": "descargar-material.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "descargar",
+    "pdf",
+    "lms",
+    "archivos"
+  ],
+  "author": "Maca Espinoza Gatica",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^24.30.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
